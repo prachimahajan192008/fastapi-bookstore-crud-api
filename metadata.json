@@ -1,0 +1,6 @@
+{
+  "name": "BookStore REST API",
+  "description": "Asynchronous BookStore CRUD REST API with Pydantic schema validation, query filtering, and interactive Swagger UI (/docs).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
